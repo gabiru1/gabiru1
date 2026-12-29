@@ -3,7 +3,8 @@
 
 - **Software Developer** | **JavaScript / TypeScript**
 - 🚀 Web developer focused on building web applications with React, Node.js, and the JavaScript ecosystem.
-- 🎮 Technology and gaming enthusiast, passionate about everything geek-related.
+- 🤖 Exploring AI technologies and concepts, including RAG and MCP.
+- 🔬 Passionate about technology, science, innovation, and exploring how things work.
 
 ## 📬 Contact
 
